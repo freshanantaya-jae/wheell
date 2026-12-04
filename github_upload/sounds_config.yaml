@@ -1,0 +1,41 @@
+# Mapping between detected object class and sound files in ./sounds/
+# Round-robin rotation will cycle through the list for each class.
+
+Person:
+  - human_adult_soft.wav
+  - human_adult_alt.wav
+  - human_adult.wav
+
+Person_Adult:
+  - human_adult_soft.wav
+  - human_adult_alt.wav
+  - human_adult.wav
+
+Person_Child:
+  - human_child_soft.wav
+  - human_child_alt.wav
+  - human_child.wav
+
+Adult:
+  - human_adult_soft.wav
+  - human_adult_alt.wav
+
+Child:
+  - human_child_soft.wav
+  - human_child_alt.wav
+
+Bicycle:
+  - bicycle_marimba.wav
+
+Vehicle:
+  - vehicle_car_soft.wav
+  - vehicle_car_alt.wav
+  - vehicle_car.wav
+
+Vehicle_Car:
+  - vehicle_car_soft.wav
+  - vehicle_car_alt.wav
+  - vehicle_car.wav
+
+Obstacle:
+  - obstacle_knock.wav

@@ -1,0 +1,44 @@
+# Configuration for Suona Spatial Audio Bridge on Wheelchair NUC (#NUC 29)
+# สามารถแก้ค่าที่นี่ได้ทันทีโดยไม่ต้องแก้โค้ด Python
+
+auto_discover_topics: true
+
+# Topic สำรอง (กรณีต้องการเจาะจงชื่อ Topic เอง)
+detection_topics:
+  - /yolo/cam0/detections_3d
+  - /yolo/cam1/detections_3d
+  - /yolo/merged/detections_3d
+  - /left_yolo/detections_3d
+  - /right_yolo/detections_3d
+  - /left_yolo_obj/detections_3d
+  - /right_yolo_obj/detections_3d
+  - /yolo/detections_3d
+  - /detections_3d
+
+image_topics:
+  left: /left_camera/color/image_raw
+  right: /right_camera/color/image_raw
+
+camera_image_topics:
+  cam0: /left_camera/color/image_raw
+  cam1: /right_camera/color/image_raw
+
+# พารามิเตอร์รวมกล้องคู่ (base_link)
+merge_radius_m: 0.55
+stale_timeout_s: 0.45
+max_simultaneous_objects: 3
+scheduler_hz: 20.0
+audio_enabled: false  # Enable only after confirming the legacy audio node is stopped.
+prefer_merged_detection_topic: true
+allow_raw_detection_fallback: false
+use_wav_category_sounds: true
+wav_sound_categories:
+  - Bicycle
+  - Vehicle_Car
+  - Obstacle
+sounds_dir: sounds
+sounds_config: sounds_config.yaml
+
+# พารามิเตอร์เสียง 3D
+rear_cue: true
+comfort_gain_limit: 0.90
